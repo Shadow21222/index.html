@@ -1,0 +1,195 @@
+
+.doe{
+    color: brown;
+}
+.sub{
+   
+    color: orangered;
+    padding: 10px;
+    font-size: smaller;
+}
+.su{
+    display: inline-block;
+    border: 1px solid rgba(255, 68, 0, 0.658);
+    padding: 3px;
+    color: rgba(255, 68, 0, 0.658);
+    font-size: 9px ;
+    margin-bottom: 0.1px;
+    margin-top: 25px;
+    letter-spacing: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+em{
+    orang
+}
+html{
+    scroll-padding-top: ;
+}
+body{
+   margin: 0;
+   /* padding: 170px;
+    
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 250px; */
+    background-color: #F0EBDF;
+    overflow-x: hidden;
+    padding: 0;
+    
+    
+}
+
+.marvelisabighead{
+    padding-top: 170px;
+    
+    padding-left: 20px;
+    padding-right: 20px;
+    /*padding-top: 250px;*/
+    
+}
+.marvel{
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 50px;
+}
+header{
+    width: 100%;
+    background-color: black;
+    color: WHEAT;
+   /* position: fixed;
+    top: 0;
+    left:0;
+    padding-left: 20px;
+    padding-bottom: 20px;*/
+    border-bottom: orangered 2px solid;
+ /*   display: flex;
+    min-height: 5%;
+    position: absolute;
+    margin-bottom:30px ;
+    margin-left:0px ;
+    margin-right: 0px;
+    margin-top: 0;
+    padding: 10px; */
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+h1{
+    font-size: 40px;
+    margin: 0;
+}
+.john{
+    color: rgba(255, 68, 0, 0.658);
+    font-style: italic;
+}
+main{
+    margin-top: 50px;
+    flex: 1;
+}
+h2{
+    font-weight: bolders;
+    font-style: ;
+}
+p{
+    color: rgb(90, 78, 78);
+}
+.mid{
+    border-left: solid 3px rgb(223, 165, 89) ;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    background-color: rgb(255, 244, 224);
+    margin-left: 25px;
+    margin-right: 45px;
+    color: black;
+}
+.fin{
+    padding: 5px;
+    background-color:black;
+    color: white;
+    margin-bottom: 30px;
+}
+.span{
+    margin-bottom: 50px;
+}
+
+.icon1::before{
+    content:"\01F4CD" ;
+    margin-right: 5px;
+
+}
+.icon2::before{
+    content: "\1F3AF";
+    margin-right: 5px;
+}
+.icon3::before{
+    content: "\1F55B";
+    margin-right: 5px;
+}
+.tag{
+    background-color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left:20px;
+    padding-right: 20px;
+
+}
+.tag1{background-color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left:20px;
+    padding-right: 20px;
+
+
+}
+.tag2{background-color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left:20px;
+    padding-right: 20px;
+
+
+}
+
+.footer{
+  /*  width: 100%;
+    background-color: black;
+    color: white;
+   bottom: 0;
+   left: 0;*/
+   background-color: rgb(22, 21, 21);
+   color: white;
+width: 100%;
+min-height: 5%;
+display: flex;
+position: absolute;
+margin-top: 30px;
+margin-left: 0px;
+margin-right: 0px;
+padding-left: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+
+.end{
+    background-color: rgb(22, 21, 21);
+    padding-left: 100px;
+    
+}
+.wap{
+    padding: 5px;
+    border: solid rgb(100, 33, 9) 1px;
+    color: rgb(100, 33, 9);
+    margin: 3px;
+    display: inline-block;
+}
+.jus{
+    background-color: black;
+     display: block;           /* Ensures it takes full width */
+    width: 100%;              /* Ensures it fills parent container */
+    padding: 10px 0; 
+    
+}
